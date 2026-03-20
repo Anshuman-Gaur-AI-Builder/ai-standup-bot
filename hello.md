@@ -2,14 +2,14 @@
 
 ## Vision
 
-Building a series of AI tools that demonstrate how enterprise workflows can transition from traditional SaaS to the M365 platform using targeted skills and agentic orchestration.
+Building a series of AI tools that demonstrate how enterprise workflows can transition from traditional SaaS to productivity tools platforms using targeted skills and agentic orchestration.
 
 ## Core Thesis
 
-The real work happens in M365 apps:
+The real work happens in productivity apps:
 
-- **Collaboration** — Teams & Outlook
-- **Enterprise Content Management** — SharePoint
+- **Collaboration** — Chat, Email
+- **Enterprise Content Management** — Document Management - GDrive, SharePoint, OneDrive
 - **Data Analysis** — Excel
 
 These are the backbones of enterprise data. Traditional SaaS is simply a logic wrapper around them.
